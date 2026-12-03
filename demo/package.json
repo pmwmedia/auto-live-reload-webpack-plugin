@@ -9,7 +9,7 @@
   "devDependencies": {
     "auto-live-reload-webpack-plugin": "..",
     "eslint": "10.16.0",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "webpack": "5.113.0",
     "webpack-cli": "7.3.1"
   }
